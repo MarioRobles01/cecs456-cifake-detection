@@ -17,7 +17,7 @@ The notebook downloads it automatically with kagglehub.
 
 **Locally:** run `pip install -r requirements.txt`, then open the notebook in Jupyter or VS Code and run all cells.
 
-It takes about 25-40 minutes with a GPU. Without a GPU it can take a few hours. I personally ran it on both to see which was faster and running it local was more reliable.
+It takes about 25-40 minutes with a GPU. Without a GPU it can take a few hours. I personally ran it on both to see which was better and running it local was more reliable.
 
 If you're on a Mac and get an SSL certificate error when the ResNet18 weights download,
 run the cell right before the ResNet18 cell first.
